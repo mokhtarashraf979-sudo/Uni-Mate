@@ -1,0 +1,241 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  }
+
+body {
+background-color: #f0f3ff;
+}
+
+.container {
+display: flex;
+min-height: 100vh;
+}
+
+/* Sidebar */
+
+.sidebar {
+width: 330px;
+background-color: #142b55;
+color: white;
+padding: 25px 15px;
+flex-shrink: 0;
+}
+
+.logo {
+text-align: center;
+margin-bottom: 35px;
+}
+
+.logo i {
+font-size: 55px;
+margin-bottom: 15px;
+}
+
+.logo h2 {
+font-size: 23px;
+}
+
+nav {
+display: flex;
+flex-direction: column;
+gap: 10px;
+}
+
+nav a {
+display: flex;
+align-items: center;
+gap: 20px;
+padding: 15px 20px;
+color: white;
+text-decoration: none;
+font-size: 21px;
+border-radius: 12px;
+}
+
+nav a i {
+font-size: 27px;
+}
+
+nav a:hover,
+nav .active {
+background-color: #1760d0;
+}
+
+.logout {
+border-top: 2px solid #536789;
+margin-top: 30px;
+padding: 25px 20px;
+font-size: 20px;
+}
+
+.logout i {
+margin-right: 15px;
+font-size: 25px;
+}
+
+/* Main Content */
+
+.main {
+flex: 1;
+padding: 50px 45px;
+min-width: 0;
+}
+
+/* Title */
+
+.title {
+display: flex;
+align-items: center;
+gap: 20px;
+margin-bottom: 30px;
+}
+
+.title i {
+font-size: 45px;
+color: #1760d0;
+}
+
+.title h1 {
+font-size: 38px;
+color: #111d38;
+}
+
+/* Table */
+
+.table-container {
+background-color: white;
+border-radius: 18px;
+overflow-x: auto;
+box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+min-width: 650px;
+}
+
+/* Table Header */
+
+thead {
+background-color: #1555b8;
+color: white;
+}
+
+th {
+padding: 18px 20px;
+text-align: left;
+font-size: 22px;
+}
+
+/* Table Body */
+
+td {
+padding: 18px 20px;
+font-size: 20px;
+color: #172442;
+border-bottom: 1px solid #e5e8f0;
+}
+
+tbody tr:nth-child(odd) {
+background-color: #f4f6fc;
+}
+
+tbody tr:nth-child(even) {
+background-color: white;
+}
+
+tbody tr:hover {
+background-color: #e7efff;
+}
+
+tbody tr:last-child td {
+border-bottom: none;
+}
+
+/* Responsive */
+
+@media (max-width: 800px) {
+
+.sidebar {
+    width: 220px;
+}
+
+.main {
+    padding: 30px 20px;
+}
+
+.title h1 {
+    font-size: 30px;
+}
+
+}
+
+@media (max-width: 550px) {
+
+.sidebar {
+    width: 75px;
+    padding: 20px 5px;
+}
+
+.logo h2 {
+    display: none;
+}
+
+nav a {
+    font-size: 0;
+    justify-content: center;
+    padding: 15px 5px;
+}
+
+nav a i {
+    font-size: 23px;
+}
+
+.logout {
+    font-size: 0;
+    padding: 20px 5px;
+}
+
+.logout i {
+    font-size: 23px;
+    margin: 0;
+}
+
+.main {
+    padding: 25px 12px;
+}
+
+.title h1 {
+    font-size: 25px;
+}
+
+.title i {
+    font-size: 30px;
+}
+
+}
+.logout a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    cursor: pointer;
+}
+
+.logout a:hover {
+    background-color: #168eea;
+    border-radius: 10px;
+}
+.logout {
+border-top: 2px solid #52698e;
+margin: 35px 10px 0;
+padding: 30px 10px;
+font-size: 18px;
+display: flex;
+align-items: center;
+gap: 25px;
+}
