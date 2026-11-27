@@ -158,10 +158,10 @@ border-bottom: none;
 
 /* Responsive */
 
-@media (max-width: 800px) {
+@media (max-width: 700px) {
 
 .sidebar {
-    width: 220px;
+    width: 350px;
 }
 
 .main {
